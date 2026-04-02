@@ -5,5 +5,5 @@ using Base: UUID
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("LibPQ")
-JLLWrappers.@generate_main_file("LibPQ", UUID("08be9ffa-1c94-5ee5-a977-46a84ec9b350"))
+JLLWrappers.@generate_main_file("LibPQ", Base.UUID("08be9ffa-1c94-5ee5-a977-46a84ec9b350"))
 end  # module LibPQ_jll

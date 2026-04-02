@@ -1,160 +1,160 @@
 [[LibPQ]]
 arch = "aarch64"
-git-tree-sha1 = "efc21e9e4822f61f22d1996179ff1cb5fefd3946"
+git-tree-sha1 = "1c5ed6726b3e0442ad699b03a842c2cf8ef0efda"
 os = "macos"
 
     [[LibPQ.download]]
-    sha256 = "cde0864cc7033e69a5db341c629cb8672b462aa2f38e727a9c295756e46b6f68"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "e668e7eb36f60df5d2d1be9f55592e35b0e182faed4078cd8eadff2c45c15fee"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.aarch64-apple-darwin.tar.gz"
 [[LibPQ]]
 arch = "aarch64"
-git-tree-sha1 = "de9d08923c6679950f593f9098499a142304cc88"
+git-tree-sha1 = "39566b7173c76f1b209d03f4892e6f6dfde829a5"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "934f5e5c798686e1b8c19b2bb4e86937e793b6feb12003e24bf79a03a5814eac"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "7a4471f19b3f8cd84f0ca389bdf0603957883c00c475a28f99c77a8fe29f9a8d"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.aarch64-linux-gnu.tar.gz"
 [[LibPQ]]
 arch = "aarch64"
-git-tree-sha1 = "77975a485342a220184008cf1dbb6bc3922fb024"
+git-tree-sha1 = "a87620a280117d59a2677012f68844f33f2dfeae"
 libc = "musl"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "59d2ab59e420d49db55db76579d4cae51a215f92f79b3ae4e53fd967b50a3877"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.aarch64-linux-musl.tar.gz"
+    sha256 = "af002b068e045e309f31ccc5005f7d2eb68463f8b9a08a50854c2abc48b5f60a"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.aarch64-linux-musl.tar.gz"
 [[LibPQ]]
 arch = "aarch64"
-git-tree-sha1 = "4569508c7362661e972800ce8771819525bdb8b8"
+git-tree-sha1 = "f5c45dca164395024e9ee42fb17861df1f3df6cb"
 os = "freebsd"
 
     [[LibPQ.download]]
-    sha256 = "325e6275b8f69bab48acf0b7cfdd44a20b4eddbe5a3a82154f39059121e146e2"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "609633de4530b12c461ff22e59b0b525c83c8621a7b84dad0e8321235456c246"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.aarch64-unknown-freebsd.tar.gz"
 [[LibPQ]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "c8f12b5d0e7a4425ccd52ed58db02032566ee861"
+git-tree-sha1 = "9440990f3f9c387cdb1d3c9cdd620601cdfe31d8"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "a8f37e09f6e50a9c96363f27d5f40a92f0d6033ecd8823f7cd14248490cfe7fc"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "e25bfc26413dca989f57d8ad54dccff835593cda361b0615748f544b38d8eeed"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.armv6l-linux-gnueabihf.tar.gz"
 [[LibPQ]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1cc5779fa342851fb8866d79811465423d5c2ce5"
+git-tree-sha1 = "b41eb126d2e788790cf0ef7bc4cde22f81aa30d5"
 libc = "musl"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "a536d329d0f01b5fd8fdc268f2d25154332882ddec7592fd54ae99fd0dd7d27c"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "b1a9fdf780848eafe14875acbea793e92c0fe4b36cf2887cf122c47dddc379d2"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.armv6l-linux-musleabihf.tar.gz"
 [[LibPQ]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "d7e3a8baa2d2bf34bfa8b9397565854b7843cff8"
+git-tree-sha1 = "81d893a8cc05346f800cd063d7ed0ed6ec29a455"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "dcc808472c8707573a9a3c9931e868c30fcc4996569ca3e3f608ac3b10e43f19"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "22c5be136d2a494bc943a0a754b4cceed1f64c465533eed43dcdece9ef6889e6"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.armv7l-linux-gnueabihf.tar.gz"
 [[LibPQ]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "743df737e07d7009f441c81996e5c055b6c8d66c"
+git-tree-sha1 = "f9eb9ecf14bd716f36a1d0c011a7b40768a21f53"
 libc = "musl"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "692655ee5faf722c66a4e9f13b41e7f146454b2e7a0c8ad965a7cb6fb5cd940d"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "f86d843e81eb84c00ed7d17e65644d59e0e3de526b0d7c39d99ce1c2006887c8"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.armv7l-linux-musleabihf.tar.gz"
 [[LibPQ]]
 arch = "i686"
-git-tree-sha1 = "2bf9a61ae44a02db0a197b1d7b29e52bba514ade"
+git-tree-sha1 = "1ce0a94a7ce082c9956f31de41eb78d9ff3950ec"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "7dab652060f0b7feb94430df6f6b35730d0e3ecc526eeec7a7a7b145b296a725"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.i686-linux-gnu.tar.gz"
+    sha256 = "1e68825c733848a3a7e9cfbd99f820825a196105237b0fceb48764342331ab46"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.i686-linux-gnu.tar.gz"
 [[LibPQ]]
 arch = "i686"
-git-tree-sha1 = "668378bea5b834d0b32702cbb910b90b599e8a53"
+git-tree-sha1 = "45bab33b881c9fb9e12eb67b176f966476843db9"
 libc = "musl"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "110c41dd26cdd89ec93ae3a1acadb1cfb43310635546e71e4b6ff07a22b96432"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.i686-linux-musl.tar.gz"
+    sha256 = "94514ab4e68fdc0a8c8da0ed4abbaf161aee5f06968c6a7995bbfb7187bcffbc"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.i686-linux-musl.tar.gz"
 [[LibPQ]]
 arch = "i686"
-git-tree-sha1 = "a46bc7f81eb2e1f0593bed5c07dfb6df4c04f3d6"
+git-tree-sha1 = "4a9a9da8e6089b2912d1ce0a961157aa285f27b0"
 os = "windows"
 
     [[LibPQ.download]]
-    sha256 = "b4fa4fad31fc816991c512dfc8d565046b49bddf2fb8fa317d7a7d5e8b4caba1"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.i686-w64-mingw32.tar.gz"
+    sha256 = "27588f3f4e5363d085a6af3b021fcbd1ce2d05c7432470c868054bfce13e0404"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.i686-w64-mingw32.tar.gz"
 [[LibPQ]]
 arch = "powerpc64le"
-git-tree-sha1 = "511e7e58ab51d71b2370c0d575b89e0da6153937"
+git-tree-sha1 = "263e705ced1a8cdd44718bd9c01b0c89c38d7481"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "04e1a0e15c442baec8a682fc899d8762febc9834d6d865e4d127812c7ee61670"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "6f45d1c39389807448025e331767696707374ed2a35437b42c8d2d6fb9f758eb"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.powerpc64le-linux-gnu.tar.gz"
 [[LibPQ]]
 arch = "riscv64"
-git-tree-sha1 = "08162366d2451de6d650d4e6611564341c3b34b7"
+git-tree-sha1 = "2360bfc652ba8990e8727ee6f30b5cf08fda43c2"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "576886b4ee8ee5cd73271d71b06e85c61a70eb3ed0015b9d495edce15517e641"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "a169c844c04e009872470c9711cc6b5fe26dee272e29483bb765e89402355ff7"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.riscv64-linux-gnu.tar.gz"
 [[LibPQ]]
 arch = "x86_64"
-git-tree-sha1 = "39c8c1e1440755b73e5746978fcfffecd7486801"
+git-tree-sha1 = "7f3b37cc1dd80bdd313dbc706ac9be694018de69"
 os = "macos"
 
     [[LibPQ.download]]
-    sha256 = "15a89b8745abbfd8519ef509df54d09485f69fc8b315a76fdc49e1dc27d3efa3"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "924be197e3a8583068a8da12620c0708d6264bcd5cc17812c6484eb591b8dd2c"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.x86_64-apple-darwin.tar.gz"
 [[LibPQ]]
 arch = "x86_64"
-git-tree-sha1 = "d67bfee69e4e5ec2cdc5cfc42cfa698e80c8e370"
+git-tree-sha1 = "cc6a764673f3c0d54e9bcf7e1a072bd9b8934d12"
 libc = "glibc"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "2a7a344e2a9bd4a865320250074848d80113e3ca455517475513d900dbe9c5aa"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "1dc0abb43b6f246090fbc69890df4c5448099e71972a9e0879bbbbf6a5776d7c"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.x86_64-linux-gnu.tar.gz"
 [[LibPQ]]
 arch = "x86_64"
-git-tree-sha1 = "e22a2925f71a6efa46be2faa552d96e5ec6ec6d9"
+git-tree-sha1 = "6e74c80b8782146854eaa8221b4f24f2a81001ac"
 libc = "musl"
 os = "linux"
 
     [[LibPQ.download]]
-    sha256 = "845ec8c4a3c638aed7fa9854c4758798cbd9e6274e4cc72b180f91cb7e4ec11e"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.x86_64-linux-musl.tar.gz"
+    sha256 = "42bff15ab75fafe01accaedfaa99e0097b57caef7afa9eb0fd497059306c59af"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.x86_64-linux-musl.tar.gz"
 [[LibPQ]]
 arch = "x86_64"
-git-tree-sha1 = "07d90d933664acf7c2255a7248c73aa8bff228ef"
+git-tree-sha1 = "6148a7779b2d29c2f76710479b309d38aeef8092"
 os = "freebsd"
 
     [[LibPQ.download]]
-    sha256 = "f2aeff5432db877c917f07a517b3626c4922bd21021f66c6047389fbbc9c8561"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "53867fd0f670b0754c13e93e52b75abbadaa0265d2f976a258844491d35142a9"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.x86_64-unknown-freebsd.tar.gz"
 [[LibPQ]]
 arch = "x86_64"
-git-tree-sha1 = "43e1c727a3d0b8c7a3b2142b567993d0a279abd0"
+git-tree-sha1 = "673edff90c61323aa17c3a2fa5905e3951018601"
 os = "windows"
 
     [[LibPQ.download]]
-    sha256 = "21c6e14932b5c6e04bad679096dbca5133cf630b02936a06e5694fca2ecc1f56"
-    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.8.0+0/LibPQ.v16.8.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "42f113ea976f7eb69b9cb333fcc47e411d847d3671ce1df94c8dd5d442d60dd0"
+    url = "https://github.com/JuliaBinaryWrappers/LibPQ_jll.jl/releases/download/LibPQ-v16.13.0+0/LibPQ.v16.13.0.x86_64-w64-mingw32.tar.gz"
